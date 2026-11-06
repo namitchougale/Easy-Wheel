@@ -155,5 +155,5 @@ See [CALCULATIONS.md](CALCULATIONS.md) for the steering math and [TESTING.md](TE
 MIT. See [LICENSE](LICENSE). Third-party dependencies and drivers have their own licenses.
 
 
--Made With The Help Of AI 
+- Made With AI 
 - Namit Chougale
